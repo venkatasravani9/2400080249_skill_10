@@ -1,10 +1,13 @@
 import React from "react";
-import StudentManager from "./StudentManager";
+import StudentList from "./StudentList";
+import AddStudent from "./AddStudent";
 
 function App() {
   return (
-    <div>
-      <StudentManager />
+    <div style={{ padding: "20px" }}>
+      <h1>Student Management System</h1>
+      <AddStudent />
+      <StudentList />
     </div>
   );
 }
